@@ -10,4 +10,4 @@ Hi, I'm Vaishnavi. I finished my computer engineering degree and am building han
 * **Automation & Analysis:** Python scripting, incident documentation, root-cause troubleshooting
 
 ## Hands-On Projects & Labs
-* *In progress: Network traffic analysis reports, Linux log investigations, and Python security scripts.*
+Internal Security Controls & Compliance Audit (PCI DSS, GDPR, SOC)
