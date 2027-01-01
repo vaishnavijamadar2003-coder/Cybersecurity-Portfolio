@@ -9,5 +9,4 @@ A collection of Hands-on cybersecurity projects, network analysis labs, and secu
 * **Operating Systems:** Linux command line, file management, log analysis
 * **Automation & Analysis:** Python scripting, incident documentation, root-cause troubleshooting
 
-## Hands-On Projects & Labs
-Internal Security Controls & Compliance Audit (PCI DSS, GDPR, SOC)
+
